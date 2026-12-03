@@ -1,5 +1,7 @@
 import {
   Building2,
+  Clock,
+  ShieldCheck,
   Code2,
   Compass,
   FileLock2,
@@ -20,13 +22,19 @@ import {
 export const CYBER_COMPANY = {
   name: "KANOHA TECHNOLOGY LIMITED",
   brn: "81598636",
-  phone: "+852 9662 8006",
+  phone: "+852 96628006",
   phoneHref: "tel:+85296628006",
   email: "kanohalimited@gmail.com",
-  address: "RM 1307, 13/F, KENBO COMMERCIAL BLDG, 335–339 QUEEN'S ROAD WEST, HONG KONG",
+  address: "RM 1307, 13/F., KENBO COMMERCIAL BUILDING, 335-339 QUEEN'S ROAD WEST, HONG KONG",
 };
 
 export type CyberItem = { title: string; desc: string; icon: LucideIcon };
+
+export const CYBER_HIGHLIGHTS: CyberItem[] = [
+  { title: "Threat intelligence", desc: "Detect · Analyze · Respond", icon: Radar },
+  { title: "Resilient by design", desc: "Security built into your journey", icon: ShieldCheck },
+  { title: "24 / 7 mindset", desc: "Always evolving protection", icon: Clock },
+];
 
 export const CYBER_PORTFOLIO: CyberItem[] = [
   {
