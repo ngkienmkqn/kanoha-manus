@@ -64,7 +64,7 @@ export default function Member() {
               </div>
               <div className="space-y-2">
                 <label className="text-sm font-medium">Phone Number</label>
-                <Input placeholder="+84 90 123 4567" />
+                <Input type="tel" placeholder="+1 (555) 123-4567" />
               </div>
               <div className="space-y-2">
                 <label className="text-sm font-medium">Business Type</label>

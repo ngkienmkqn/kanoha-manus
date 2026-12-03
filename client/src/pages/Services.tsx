@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Truck, Package, ShoppingBag, Headphones, ShieldCheck, Globe, Anchor, BarChart, ArrowRight } from "lucide-react";
+import { Truck, Package, ShoppingBag, Headphones, ShieldCheck, Globe, Anchor, BarChart, ArrowRight, Lock } from "lucide-react";
 import { Link } from "wouter";
 
 const services = [
@@ -16,6 +16,13 @@ const services = [
     icon: ShieldCheck,
     features: ["Regulatory Guidance", "Supplier Negotiation", "Customs Management", "Door-to-Door Delivery"],
     link: "/services/entrusted-import"
+  },
+  {
+    title: "Cybersecurity",
+    desc: "Through KANOHA TECHNOLOGY, we deliver security technologies, consulting, integration and managed services to protect your digital assets.",
+    icon: Lock,
+    features: ["Network & Cloud Security", "Threat Detection & Response", "Identity & Data Protection", "Managed Security Services"],
+    link: "/cybersecurity"
   },
   {
     title: "Drop Shipping",

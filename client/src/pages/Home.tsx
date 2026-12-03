@@ -11,7 +11,8 @@ import {
   Package,
   Truck,
   ShoppingBag,
-  Headphones
+  Headphones,
+  ShieldCheck
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link, useLocation } from "wouter";
@@ -158,6 +159,11 @@ export default function Home() {
                       Entrusted Import
                     </Button>
                   </Link>
+                  <Link href="/cybersecurity">
+                    <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                      Cybersecurity
+                    </Button>
+                  </Link>
                 </div>
                 <Link href="/services">
                   <Button variant="link" className="text-primary text-lg p-0 h-auto font-bold hover:no-underline group mt-4">
@@ -179,10 +185,10 @@ export default function Home() {
       </Section>
 
       {/* SECTION 3: EXPLORE PREVIEW (Replaces Product Grid) */}
-      <Section id="explore" className="bg-muted/20">
+      <Section id="explore" className="bg-muted/20 lg:pr-[88px]">
         <div className="container">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div className="bg-background p-12 border border-border hover:border-primary transition-colors duration-300 group cursor-pointer" onClick={() => window.location.href='/products'}>
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 xl:gap-10">
+            <div className="bg-background p-10 xl:p-12 border border-border hover:border-primary transition-colors duration-300 group cursor-pointer" onClick={() => window.location.href='/products'}>
               <Package className="w-16 h-16 text-secondary mb-8 group-hover:scale-110 transition-transform" />
               <h2 className="text-4xl font-serif font-bold mb-6">Our Products</h2>
               <p className="text-xl text-muted-foreground mb-8">
@@ -192,7 +198,7 @@ export default function Home() {
                 View Catalog <ArrowRight className="w-4 h-4" />
               </span>
             </div>
-            <div className="bg-background p-12 border border-border hover:border-primary transition-colors duration-300 group cursor-pointer" onClick={() => window.location.href='/services'}>
+            <div className="bg-background p-10 xl:p-12 border border-border hover:border-primary transition-colors duration-300 group cursor-pointer" onClick={() => window.location.href='/services'}>
               <Truck className="w-16 h-16 text-secondary mb-8 group-hover:scale-110 transition-transform" />
               <h2 className="text-4xl font-serif font-bold mb-6">Our Services</h2>
               <p className="text-xl text-muted-foreground mb-8">
@@ -202,6 +208,19 @@ export default function Home() {
                 Learn More <ArrowRight className="w-4 h-4" />
               </span>
             </div>
+            <Link
+              href="/cybersecurity"
+              className="block md:col-span-2 xl:col-span-1 bg-background p-10 xl:p-12 border border-border hover:border-primary transition-colors duration-300 group"
+            >
+              <ShieldCheck className="w-16 h-16 text-secondary mb-8 group-hover:scale-110 transition-transform" />
+              <h2 className="text-4xl font-serif font-bold mb-6">Cybersecurity</h2>
+              <p className="text-xl text-muted-foreground mb-8">
+                Security technologies, integration and managed services by KANOHA TECHNOLOGY.
+              </p>
+              <span className="text-primary font-bold uppercase tracking-widest flex items-center gap-2">
+                Learn More <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
           </div>
         </div>
       </Section>
@@ -298,6 +317,12 @@ export default function Home() {
         <div className="container text-center">
           <p className="text-white/50 font-medium">
             © {new Date().getFullYear()} KANOHA LIMITED. All rights reserved.
+          </p>
+          <p className="mt-3 text-sm text-white/40">
+            Trade & Distribution · KANOHA LIMITED &nbsp;|&nbsp;{" "}
+            <Link href="/cybersecurity" className="hover:text-white/70 transition-colors">
+              Cybersecurity · KANOHA TECHNOLOGY LIMITED
+            </Link>
           </p>
         </div>
       </footer>

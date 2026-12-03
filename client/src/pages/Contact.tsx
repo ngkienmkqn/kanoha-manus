@@ -11,6 +11,7 @@ const GROUP_COMPANIES = [
     name: "KANOHA LIMITED",
     role: "Parent Company",
     note: null,
+    business: "Trade, distribution & logistics services",
     brn: "77639812",
     incorporated: "23 January 2025",
   },
@@ -18,6 +19,7 @@ const GROUP_COMPANIES = [
     name: "KANOHA TECHNOLOGY LIMITED",
     role: "Subsidiary",
     note: "Subsidiary of KANOHA LIMITED",
+    business: "Cybersecurity distribution, integration & services",
     brn: "81598636",
     incorporated: "12 November 2026",
   },
@@ -135,6 +137,8 @@ export default function Contact() {
                 </div>
 
                 <dl className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-x-6 gap-y-1 sm:gap-y-3 text-sm sm:text-base">
+                  <dt className="text-muted-foreground">Business</dt>
+                  <dd className="font-semibold mb-3 sm:mb-0">{company.business}</dd>
                   <dt className="text-muted-foreground">Business Registration No.</dt>
                   <dd className="font-semibold mb-3 sm:mb-0 tabular-nums">{company.brn}</dd>
                   <dt className="text-muted-foreground">Date of Incorporation</dt>

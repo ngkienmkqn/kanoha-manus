@@ -11,7 +11,8 @@ import {
   Users,
   Menu,
   X,
-  Phone
+  Phone,
+  ShieldCheck
 } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
@@ -48,6 +49,7 @@ const CommandNavigation = () => {
     { id: "about", label: "About", icon: Globe, path: "/about" },
     { id: "products", label: "Products", icon: Package, path: "/products" },
     { id: "services", label: "Services", icon: Anchor, path: "/services" },
+    { id: "cybersecurity", label: "Security", icon: ShieldCheck, path: "/cybersecurity" },
     { id: "contact", label: "Contact", icon: MessageSquare, path: "/contact" },
     { id: "member", label: "Member", icon: Users, path: "/member" },
     { id: "policy", label: "Policy", icon: FileText, path: "/policy" },

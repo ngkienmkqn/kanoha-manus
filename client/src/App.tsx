@@ -16,6 +16,7 @@ import Services from "./pages/Services";
 import FreightForwarding from "./pages/FreightForwarding";
 import EntrustedImport from "./pages/EntrustedImport";
 import ProductDetail from "./pages/ProductDetail";
+import Cybersecurity from "./pages/Cybersecurity";
 
 
 function Router() {
@@ -32,6 +33,7 @@ function Router() {
         <Route path={"/services/freight-forwarding"} component={FreightForwarding} />
         <Route path={"/services/entrusted-import"} component={EntrustedImport} />
         <Route path={"/product/:id"} component={ProductDetail} />
+        <Route path={"/cybersecurity"} component={Cybersecurity} />
         <Route path={"/404"} component={NotFound} />
         {/* Final fallback route */}
         <Route component={NotFound} />
