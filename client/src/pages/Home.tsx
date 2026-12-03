@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link, useLocation } from "wouter";
+import { CYBER_PORTFOLIO } from "@/data/cybersecurity";
 
 // --- Components ---
 
@@ -67,7 +68,7 @@ export default function Home() {
 
 
       {/* SECTION 1: HERO */}
-      <Section id="home" className="h-screen flex items-center p-0 relative overflow-hidden">
+      <Section id="home" className="flex items-center relative overflow-hidden pt-28! pb-16! md:pt-24! md:pb-20!">
         <motion.div 
           style={{ y }}
           className="absolute inset-0 z-0"
@@ -102,7 +103,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="flex flex-col sm:flex-row gap-6"
+              className="flex flex-col sm:flex-row sm:flex-wrap gap-6"
             >
               <Link href="/products">
                 <AuthorityButton>
@@ -115,6 +116,11 @@ export default function Home() {
               >
                 Why Choose Us
               </AuthorityButton>
+              <Link href="/cybersecurity">
+                <AuthorityButton variant="secondary">
+                  <ShieldCheck className="w-5 h-5" /> Cybersecurity
+                </AuthorityButton>
+              </Link>
             </motion.div>
           </div>
         </div>
@@ -179,6 +185,54 @@ export default function Home() {
                 alt="Warehouse Operations" 
                 className="w-full relative z-10 shadow-2xl grayscale hover:grayscale-0 transition-all duration-700"
               />
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      {/* SECTION 2B: CYBERSECURITY (KANOHA TECHNOLOGY LIMITED) */}
+      <Section id="cybersecurity" className="bg-muted/20 relative lg:pr-[88px]">
+        <div className="container">
+          <div className="flex flex-col-reverse lg:flex-row gap-16 items-center">
+            <div className="lg:w-1/2 relative w-full">
+              <div className="absolute -inset-4 border-2 border-primary/20 z-0" />
+              <img
+                src="/images/services/service_cybersecurity.jpg"
+                alt="Cybersecurity threat monitoring"
+                width={1600}
+                height={893}
+                className="w-full h-auto relative z-10 shadow-2xl"
+              />
+            </div>
+            <div className="lg:w-1/2">
+              <span className="text-sm font-bold tracking-widest uppercase text-primary mb-4 block">
+                New · KANOHA TECHNOLOGY
+              </span>
+              <h2 className="text-5xl md:text-6xl font-serif font-bold text-foreground mb-8 leading-tight">
+                Cybersecurity for a resilient digital future.
+              </h2>
+              <p className="text-xl text-muted-foreground font-medium leading-relaxed mb-8">
+                Beyond trade and distribution, KANOHA delivers cybersecurity through our subsidiary KANOHA TECHNOLOGY
+                LIMITED — technology distribution, consulting, integration and managed security services.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4 mb-10">
+                {CYBER_PORTFOLIO.map((item) => (
+                  <div key={item.title} className="flex items-center gap-3">
+                    <div className="w-2 h-2 bg-secondary rotate-45 shrink-0" />
+                    <span className="text-lg font-bold text-foreground">{item.title}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-6">
+                <Link href="/cybersecurity">
+                  <AuthorityButton>
+                    Explore Cybersecurity <ArrowRight className="w-5 h-5" />
+                  </AuthorityButton>
+                </Link>
+                <Link href="/contact">
+                  <AuthorityButton variant="secondary">Talk to an Expert</AuthorityButton>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
